@@ -17,6 +17,8 @@ Kumpulan ringkasan riset psikologi manusia yang bisa dipakai untuk penjualan dan
 6. Reciprocity
 7. Scarcity
 
+Bacaan Jilid 2 (`pdf/bacaan-riset-jilid-2.pdf`): framing effect, default effect, IKEA effect, goal gradient, dan choice overload.
+
 ## Catatan
 
 Isi ringkasan disusun dari pengetahuan umum tentang riset terkait dan belum diverifikasi ulang terhadap sumber asli. Periksa sumber aslinya sebelum mengutip secara formal.
