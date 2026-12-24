@@ -19,6 +19,8 @@ Kumpulan ringkasan riset psikologi manusia yang bisa dipakai untuk penjualan dan
 
 Bacaan Jilid 2 (`pdf/bacaan-riset-jilid-2.pdf`): framing effect, default effect, IKEA effect, goal gradient, dan choice overload.
 
+Topik tambahan (satu PDF per topik di `pdf/`): foot-in-the-door, mere exposure, sunk cost, mental accounting, status quo bias, norma sosial, pratfall effect, present bias, halo effect, dan zeigarnik effect.
+
 ## Catatan
 
 Isi ringkasan disusun dari pengetahuan umum tentang riset terkait dan belum diverifikasi ulang terhadap sumber asli. Periksa sumber aslinya sebelum mengutip secara formal.
